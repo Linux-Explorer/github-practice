@@ -1,7 +1,1 @@
-# Linux Learning
-
-This repository contains my Linux
-administration practice and commands.
-
-OS: Ubuntu Server
-Learning: Linux Administration
+I am learning Git and GitHub on Ubuntu Server.
